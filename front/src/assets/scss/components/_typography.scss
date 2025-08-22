@@ -1,0 +1,41 @@
+@import '../common/index';
+
+body {
+    font-family: "Montserrat" !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+span,
+strong {
+    font-family: "Montserrat" !important;
+}
+h1 {
+    color: $primary;
+    font-size: 32px !important;
+    margin: 1.5rem 0rem !important;
+    font-weight: 700 !important;
+}
+.page-heading-center {
+    text-align: center;
+}
+.page-heading-left {
+    text-align: left;
+}
+.page-sub-heading {
+    text-align: center;
+    font-weight: 500;
+    color: $sub-heading;
+    font-size: 18px;
+}
+.Toastify__toast-body {
+    font-family: "Montserrat";
+    font-weight: 500;
+    color: $tertiary;
+}

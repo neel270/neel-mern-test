@@ -1,0 +1,88 @@
+$primary: #4d8481 !default;
+$secondary: #2f2f2f !default;
+
+$tertiary: #424242;
+$error: #d42a2a;
+$focus: #1176d4;
+$success: #28b012;
+$primary-hover: #4d8481;
+$secondary-hover: #1d1d1d;
+$sub-heading: #aaaaaa;
+$error-hover: #a10f0f;
+$view-text: #636363;
+$waring-text: #ff9043;
+$area-box: #dfeae0;
+$disabled-btn: #ebebeb;
+$disabled-text: #a4a4a4;
+$error-Color: rgb(148, 48, 48);
+$transparent: rgba(255, 255, 255, 0);
+
+$orderbg: #f5f5f5;
+$buttoncardbg: rgba(77, 132, 129, 0.07);
+
+$white: #fff;
+$black: black;
+$light-color: #a9a9aa;
+$bordercolor: #dedede;
+
+$form-field: #212529;
+
+// Order Details
+$approve-text: #39a956;
+$approve-bg: #dcffe5;
+$approve-border: rgba(0, 255, 66, 0.07);
+
+$refund-text: #ffb900;
+$refund-bg: #fffbf1;
+$refund-border: rgba(255, 182, 0, 0.07);
+
+$error-text: #a72121;
+$error-bg: #f9dbdbfa;
+$error-border: rgba(255, 182, 0, 0.07);
+
+//card color code in order screen
+$box-shadow-card-add: #d3d3d3;
+$card-bg-add: #fdfdfd;
+
+$subheading: #adadad;
+// scss-docs-start color-variables
+$blue:    #0d6efd;
+$indigo:  #6610f2;
+$purple:  #6f42c1;
+$pink:    #d63384;
+$red:     #dc3545;
+$orange:  #fd7e14;
+$yellow:  #ffc107;
+$green:   #198754;
+$teal:    #20c997;
+$cyan:    #0dcaf0;
+$white:    #fff;
+$gray-100: #f8f9fa;
+$gray-200: #e9ecef;
+$gray-300: #dee2e6;
+$gray-400: #ced4da;
+$gray-500: #adb5bd;
+$gray-600: #6c757d;
+$gray-700: #495057;
+$gray-800: #343a40;
+$gray-900: #212529;
+$black:    #000;
+// scss-docs-start theme-color-variables
+$info:          $cyan !default;
+$warning:       $yellow !default;
+$danger:        $red !default;
+$light:         $gray-100 !default;
+$dark:          $gray-900 !default;
+// scss-docs-end theme-color-variables
+
+// scss-docs-start theme-colors-map
+$theme-colors: (
+  "primary":    $primary,
+  "secondary":  $secondary,
+  "success":    $success,
+  "info":       $info,
+  "warning":    $warning,
+  "danger":     $danger,
+  "light":      $light,
+  "dark":       $dark
+) !default;

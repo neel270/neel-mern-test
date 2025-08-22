@@ -1,0 +1,58 @@
+.ckeditor {
+  width: 100%;
+  
+  .main-container {
+    width: 100%;
+  }
+  
+  .ck.ck-toolbar.ck-toolbar_grouping > .ck-toolbar__items {
+    flex-wrap: wrap;
+  }
+}
+
+/* Dark theme for CKEditor */
+$dark-bg: #fff;
+$dark-border: #000207;
+$white-text: #000207;
+
+// .ck {
+//   &.ck-editor__main,
+//   &.ck-list,
+//   &.ck-reset {
+//     background-color: $dark-bg !important;
+//     color: $white-text !important;
+//   }
+  
+//   &.ck-toolbar {
+//     background-color: $dark-bg !important;
+//     border: 1px solid $dark-border !important;
+//   }
+  
+//   &.ck-sticky-panel__content {
+//     border: 1px solid $dark-border !important;
+//   }
+  
+//   &.ck-button {
+//     background: transparent !important;
+//     color: $white-text !important;
+    
+//     &:hover {
+//       background: $dark-bg !important;
+//     }
+//   }
+  
+//   &.ck-content {
+//     background-color: $dark-bg !important;
+//     color: $white-text !important;
+//     border: 1px solid $dark-border !important;
+//   }
+  
+//   &.ck-dropdown__panel,
+//   &.ck-menu__panel {
+//     background-color: $dark-bg !important;
+//   }
+  
+//   &.ck-list__item:hover {
+//     background-color: $dark-bg !important;
+//   }
+// }

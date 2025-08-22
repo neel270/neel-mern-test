@@ -1,0 +1,51 @@
+{
+  "name": "neel-practical-server",
+  "version": "1.0.0",
+  "description": "neel practical server",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon --max-old-space-size=8192 server.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "preinstall": "npx only-allow pnpm",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write './**/*.{js,jsx,ts,tsx,css,md,json}' --config ./.prettierrc"
+  },
+  "author": "",
+  "license": "ISC",
+  "nodemonConfig": {
+    "ignore": [
+      "lang/*.json",
+      "lang/*/*.json"
+    ]
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.32.0",
+    "chalk": "^5.4.1",
+    "eslint": "^9.32.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-n": "^17.21.3",
+    "eslint-plugin-prettier": "^5.5.3",
+    "eslint-plugin-react": "^7.37.5",
+    "globals": "^16.3.0",
+    "module-alias": "^2.2.3",
+    "nodemon": "^3.1.10",
+    "only-allow": "^1.2.1",
+    "prettier": "^3.6.2"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "express-validation": "^4.1.1",
+    "http-errors": "^2.0.0",
+    "joi": "^17.13.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.0",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2"
+  }
+}

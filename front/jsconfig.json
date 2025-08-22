@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./src",
+    "paths": {
+      "components/*": ["common/components/*"],
+      "layouts/*": ["common/layouts/*"],
+      "common/*": ["common/*"],
+      "assets/*": ["assets/*"],
+      "api/*": ["api/*"],
+      "hooks/*": ["hooks/*"],
+      "config": ["config/*"],
+      "libs/*": ["libs/*"],
+      "helpers/*": ["helpers/*"],
+      "store/*": ["store/*"],
+      "@/*": ["*"]
+
+    }
+  },
+  "include": ["src"],
+  "exclude": ["node_modules"]
+}
